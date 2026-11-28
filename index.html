@@ -1,0 +1,1362 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GCM-Gorda</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="img/png" href="img/teratai1.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR ATAS (Bootstrap) -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top" id="mainTopNav">
+    <div class="container">
+      <!-- Kiri: Logo & Brand -->
+      <a class="navbar-brand d-flex align-items-center gap-3 m-0 text-decoration-none" href="#home">
+        <div class="logo-wrapper">
+          <img src="img/teratai1.png" alt="Logo" width="40" height="40" class="custom-logo shadow-sm" />
+        </div>
+
+        <div class="d-flex flex-column">
+          <span class="brand-title">DIGITAL GUIDEBOOK</span>
+          <span class="brand-subtitle">GONTOR CAMPUS 2</span>
+        </div>
+      </a>
+
+      <!-- Tombol GUIDEBOOK dipindah keluar collapse agar tetap tampil di Mobile -->
+      <a class="btn btn-biru order-lg-3 ms-auto ms-lg-2" href="#guidebook">GUIDEBOOK</a>
+
+      <!-- Menu 5 link (Hanya tampil di Desktop > 768px / lg ke atas) -->
+      <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">HOME</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">ABOUT</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#performances">PERFORMANCES</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#timeline">TIMELINE</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#judge">JUDGES</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BOTTOM NAVBAR MELENGKUNG (Hanya tampil di Mobile <= 768px) -->
+  <nav class="mob-notch-nav" id="mobNotchNav" aria-label="Navigasi Mobile">
+    <div class="mob-notch-bar">
+      <!-- Indikator lekukan & lingkaran melayang -->
+      <div class="mob-notch-indicator" id="mobNotchIndicator">
+        <div class="mob-notch-curve-left"></div>
+        <div class="mob-notch-curve-right"></div>
+        <div class="mob-notch-bubble"></div>
+      </div>
+
+      <!-- 1. HOME -->
+      <a href="#home" class="mob-notch-item is-active" data-index="0">
+        <span class="mob-notch-icon">
+          <i class="fa-solid fa-house-crack" aria-hidden="true"></i>
+        </span>
+        <span class="mob-notch-label">Home</span>
+      </a>
+
+      <!-- 2. ABOUT -->
+      <a href="#about" class="mob-notch-item" data-index="1">
+        <span class="mob-notch-icon">
+          <i class="fa-solid fa-play" aria-hidden="true"></i>
+        </span>
+        <span class="mob-notch-label">About</span>
+      </a>
+
+      <!-- 3. PERFORMANCES / SHOWS -->
+      <a href="#performances" class="mob-notch-item" data-index="2">
+        <span class="mob-notch-icon">
+          <i class="fa-solid fa-guitar" aria-hidden="true"></i>
+        </span>
+        <span class="mob-notch-label">Shows</span>
+      </a>
+
+      <!-- 4. TIMELINE -->
+      <a href="#timeline" class="mob-notch-item" data-index="3">
+        <span class="mob-notch-icon">
+          <i class="fa-solid fa-timeline" aria-hidden="true"></i>
+        </span>
+        <span class="mob-notch-label">Timeline</span>
+      </a>
+
+      <!-- 5. JUDGES -->
+      <a href="#judge" class="mob-notch-item" data-index="4">
+        <span class="mob-notch-icon">
+          <i class="fa-solid fa-users" aria-hidden="true"></i>
+        </span>
+        <span class="mob-notch-label">Judges</span>
+      </a>
+    </div>
+  </nav>
+
+  <div class="jumbotron" id="home">
+    <div class="container">
+      <div class="logo-wrapper">
+        <div class="logo-tengah">
+          <img src="img/teratai1.png" alt="Logo" width="140" height="140" />
+        </div>
+        <div class="orbit-not">
+          <span class="note n1"><img src="img/not2.png" width="20"></span>
+          <span class="note n2"><img src="img/not2.png" width="20"></span>
+          <span class="note n4"><img src="img/not.png" width="20"></span>
+          <span class="note n3"><img src="img/not3.png" width="20"></span>
+        </div>
+      </div>
+      <h1 class="headline">GORDA<span><br>COLOURFUL MUSIC</span></h1>
+      <hr class="my-4" />
+      <p>Satukan Iman Dalam Harmoni, Semangat Asa Dalam Melodi</p>
+      <div class="tombol-2">
+        <a class="btn btn-biru" href="#digital-letter" role="button">DIGITAL LETTER</a>
+        <a class="btn btn-biru" href="#live-chat" role="button">LIVE CHAT GCM</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="running-text-wrapper">
+    <div class="running-text-track">
+      <span><img src="img/outtam.svg" class="logo-marhala" width="40" height="50"> GORDA COLOURFUL MUSIC</span>
+      <span><img src="img/outtam.svg" class="logo-marhala" width="40" height="50"> SATUKAN IMAN DALAM HARMONY</span>
+      <span><img src="img/outtam.svg" class="logo-marhala" width="40" height="50"> GONTOR KAMPUS 2</span>
+      <span><img src="img/outtam.svg" class="logo-marhala" width="40" height="50"> BRIGHT, BOLD, BRILLIANT</span>
+      <span><img src="img/outtam.svg" class="logo-marhala" width="40" height="50"> GORDA TILL I DIE</span>
+      <span><img src="img/outtam.svg" class="logo-marhala" width="40" height="50"> GORDA COLOURFUL MUSIC</span>
+      <span><img src="img/outtam.svg" class="logo-marhala" width="40" height="50"> SATUKAN IMAN DALAM HARMONY</span>
+      <span><img src="img/outtam.svg" class="logo-marhala" width="40" height="50"> GONTOR KAMPUS 2</span>
+      <span><img src="img/outtam.svg" class="logo-marhala" width="40" height="50"> BRIGHT, BOLD, BRILLIANT</span>
+      <span><img src="img/outtam.svg" class="logo-marhala" width="40" height="50"> GORDA TILL I DIE</span>
+    </div>
+  </div>
+
+  <section class="about">
+    <div class="container" id="about">
+      <div class="d-flex flex-column title-about">
+        <span>TENTANG ACARA</span>
+        <span class="title-about2">GORDA COLOURFUL MUSIC</span>
+      </div>
+      <p class="about-deskripsi">Menyelami lebih dekat filosofi, deretan penampilan, dan detail pelaksanaan pentas musik
+        penuh warna yang siap menggetarkan panggung tahun ini.</p>
+      <!-- ini bagian kartunya -->
+      <div class="row g-4 justify-content-center">
+
+        <!-- Kartu Pertama (Kolom Kiri) -->
+        <div class="col-12 col-md-6">
+          <div class="card rounded-5 shadow-sm h-100" style="max-width: 40rem;">
+            <div class="card-body">
+              <h6 class="card-subtitle mb-2 text-muted">NAMA ACARA</h6>
+              <h5 class="card-title">GORDA COLOURFUL MUSIC</h5>
+              <p class="card-text"><span style="font-weight: 600;">Gorda Colorful Music</span> adalah ajang musik dan
+                film pendek guru pengabdian Gontor Kampus 2 untuk mempererat ukhuwah dan menyiarkan seni bernilai
+                Islami.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kartu Kedua (Kolom Kanan) -->
+        <div class="col-12 col-md-6">
+          <div class="card kartu-about rounded-5 shadow-sm h-100" style="max-width: 50rem;">
+            <div class="card-body">
+              <h6 class="card-subtitle mb-2">MOTTO ACARA</h6>
+              <h5 class=" card-title2">Satukan Iman Dalam Harmoni, Semangat Asa Dalam Melodi</h5>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container mycard my-5">
+      <div class="card card-waktu shadow-sm mb-4">
+        <div class="card-body p-4">
+          <h6 class="section-label mb-4">WAKTU & TEMPAT</h6>
+          <div class="row g-4 align-items-center">
+
+            <!-- Hari/Tanggal -->
+            <div class="col-12 col-md-4 d-flex align-items-center">
+              <div class="icon-box me-3"><img src="img/tanggal.svg" width="20" height="20"></div>
+              <div>
+                <small class="text-muted d-block info-title">HARI/TANGGAL</small>
+                <span class="info-text">Kamis, 10 Desember 2026 M</span>
+              </div>
+            </div>
+
+            <!-- Waktu -->
+            <div class="col-12 col-md-4 d-flex align-items-center">
+              <div class="icon-box me-3"><img src="img/waktu.svg" width="20" height="20"></div>
+              <div>
+                <small class="text-muted d-block info-title">WAKTU</small>
+                <span class="info-text">Pukul 19.30 s.d. selesai</span>
+              </div>
+            </div>
+
+            <!-- Item 3: Tempat -->
+            <div class="col-12 col-md-4 d-flex align-items-center">
+              <div class="icon-box me-3"><img src="img/location.svg" width="15" height="20"></div>
+              <div>
+                <small class="text-muted d-block info-title">TEMPAT</small>
+                <span class="info-text">Lapangan Sintesa PMDG Kampus 2</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ini bagian tujuan acara -->
+    <div class="container mytujuan my-5">
+      <div class="card card-waktu2 shadow-sm mb-4">
+        <div class="card-body p-4">
+          <h6 class="section-label mb-4" style="color: #16587b; font-size: 15px;">TUJUAN ACARA</h6>
+          <div class="row g-4 align-items-start">
+            <div class="col-12 col-md-4 d-flex">
+              <div>
+                <p class="tujuanacr text-justify mb-0 d-flex align-items-start">
+                  <img src="img/not2.png" width="20" height="20" style="margin-right: 10px; flex-shrink: 0;">
+                  <span>Menjadi wadah bagi para guru pengabdian untuk menyalurkan dan mengasah bakat serta kreativitas
+                    di bidang seni musik dan pembuatan film pendek.</span>
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 d-flex">
+              <div>
+                <p class="tujuanacr text-justify mb-0 d-flex align-items-start">
+                  <img src="img/not2.png" width="20" height="20" style="margin-right: 10px; flex-shrink: 0;">
+                  <span>Mempererat Ukhuwah Islamiyah, Memperkuat tali silaturahmi, kebersamaan, dan persaudaraan
+                    antar-angkatan guru pengabdian di Pondok Modern Darussalam Gontor Kampus 2.</span>
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 d-flex">
+              <div>
+                <p class="tujuanacr text-justify mb-0 d-flex align-items-start">
+                  <img src="img/not2.png" width="20" height="20" style="margin-right: 10px; flex-shrink: 0;">
+                  <span>Menanamkan dan Melestarikan Nilai Seni Islami, Membuktikan serta mengimplementasikan prinsip
+                    "Ana Fannan wa Ana Muslim" bahwa santri dapat menjadi seniman sejati tanpa meninggalkan nilai-nilai
+                    pendidikan, moral, dan spiritual Islam.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ini bagian filososi logo -->
+  <section>
+    <div class="container my-5" style="max-width: 50rem;">
+
+      <!-- HEADER -->
+      <div class="d-flex flex-column title-about">
+        <span>FILOSOFI LOGO</span>
+        <span class="title-about2">GORDA COLOURFUL MUSIC</span>
+      </div>
+      <div>
+        <div class="node-diagram-wrapper" id="diagramContainer">
+          <div class="connecting-line line-top active-line" id="line-0"></div>
+          <div class="connecting-line line-right" id="line-1"></div>
+          <div class="connecting-line line-bottom" id="line-2"></div>
+          <div class="connecting-line line-left" id="line-3"></div>
+          <!-- ini bagian kanan kiri = logo atas -->
+          <button class="node-btn top active" data-index="0" aria-label="Elemen Atas">
+            <img src="img/biola.svg" alt="Biola" class="node-icon">
+          </button>
+          <!-- logo kanan -->
+          <button class="node-btn right" data-index="1" aria-label="Elemen Kanan">
+            <img src="img/slng.svg" alt="Elemen Kanan" class="node-icon">
+          </button>
+          <!--logo bawah-->
+          <button class="node-btn bottom" data-index="2" aria-label="Elemen Bawah">
+            <img src="img/terataiii.svg" alt="Teratai" class="node-icon">
+          </button>
+          <!--logog kiri-->
+          <button class="node-btn left" data-index="3" aria-label="Elemen Kiri">
+            <img src="img/titk 5.svg" alt="Elemen Kiri" class="node-icon">
+          </button>
+          <!-- logo tengah -->
+          <div class="center-logo-box" title="Gorda Official Logo">
+            <img src="img/teratai1.png" alt="logoGCM" width="50" height="50" viewBox="0 0 24 24" fill="none"
+              stroke="#16587b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            </img>
+          </div>
+        </div>
+        <!-- awal mula -->
+        <div class="card card-filosofi mt-4 mx-auto p-4 text-center w-100" style="max-width: 36rem;">
+          <span class="badge-filosofi mb-2">ELEMEN UTAMA</span>
+          <h4 class="fw-bold mb-2" id="filosofiTitle" style="color: #16587b; transition: opacity 0.25s ease;">BIOLA</h4>
+          <p class="text-muted mb-0" id="filosofiDesc" style="transition: opacity 0.25s ease;">Sebuah simbol tentang
+            bagaimana keteguhan prinsip dan fokus yang terarah berpadu dengan proses pertumbuhan yang penuh seni,
+            menunjukkan bahwa keindahan hidup lahir dari kedisiplinan,nilai-nilai dan filsafat kehidupan.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- bagian categori  -->
+  <section class="section-header-da">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- Kolom Kiri: Judul Besar Dua Warna & Subtitle -->
+        <div class="col-lg-7 mb-4 mb-lg-0">
+
+          <h2 class="main-title" id="performances">
+            <span class="title-dark">DAFTAR</span><br>
+            <span class="title-light">PENAMPILAN</span>
+          </h2>
+        </div>
+
+        <!-- Kolom Kanan: Deskripsi & Tombol Aksi -->
+        <div class="col-lg-5">
+          <p class="desc-text">
+            Berikut adalah daftar penampilan Gorda Colourful Music. Klik pada kartu untuk melihat deskripsi,
+            kategori, jadwal, serta informasi lainnya.
+          </p>
+          <div class="btn-group-da">
+            <a href="#" class="btn-primary-orange">Lihat Seluruh Penampilan</a>
+            <a href="#" class="btn-outline-orange">Buku Panduan GCM</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ini bagian categori  -->
+  <div class="category-filter-wrap" id="list-kartu">
+    <button class="btn-cat active" data-filter="semua">Semua</button>
+    <button class="btn-cat" data-filter="seni musik">Seni Musik</button>
+    <button class="btn-cat" data-filter="seni visual">seni Visual</button>
+  </div>
+
+  <!-- ================= 1. KONTAINER KARTU PENAMPILAN ================= -->
+  <div class="bagian-categori">
+
+    <!-- Card 1 -->
+    <div class="card2 card-categori" data-category="seni musik">
+      <div>
+        <div class="card-header-top">
+          <span class="badge-number">01</span>
+          <span class="badge-code">A-01</span>
+        </div>
+        <h3 class="card-title3">BRISIC</h3>
+        <p class="card-desc">Penampilan band dari guru tahun pertama "CORUSCANT" dengan nama band "BRISIC-Brilliant
+          Music" yang akan membawakan 2 lagu dengan judul Gorda Milikku dan Tendangan dari langit X Beraksi</p>
+      </div>
+      <div class="card-footer-bottom">
+        <span class="card-time"><i class="far fa-clock"></i> 7 Menit</span>
+        <a href="javascript:void(0)" class="card-detail-link btn-buka-detail" data-kode="A-01"
+          data-kategori="Seni Musik" data-judul="BRISIC" data-durasi="7 Menit" data-gambar="img/back4.png"
+          data-deskripsi="Penampilan band dari guru tahun pertama CORUSCANT dengan nama band BRISIC-Brilliant
+          Music yang akan membawakan 2 lagu dengan judul Gorda Milikku dan Tendangan dari langit X Beraksi"
+          data-vokalis="Alfan Rossi Alma'aruf Setiawan, Muhammad Rayhan Fahrezy Asry"
+          data-gitaris="Azka Adira Faith, Muhammad Maulana Kholil Ghibran" data-drummer="Seven Onine Bey Fananie"
+          data-keyboardis="Tri Cahyono, Muhammad Kholid Al Ghifary" data-bassist="Samudra Marvellino Arisandi"
+          data-lagu="Gorda Milikku"
+          data-lirik="Hanya bilik bambu tempat tinggal kita&#10;Tanpa hiasan, tanpa lukisan&#10;Beratap jerami, beralaskan tanah&#10;Namun semua ini punya kita"
+          data-lagu2="Tendangan Dari Langit"
+          data-lirik2="Di saat terlintas di benakku&#10;Serasa hariku anganku ingin sepertimu&#10;Terus seiring berjalannya waktu&#10;Serasa hidupku karenamulah aku">
+          Lihat Detail &rarr;
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card2 card-categori" data-category="seni musik">
+      <div>
+        <div class="card-header-top">
+          <span class="badge-number">02</span>
+          <span class="badge-code">A-02</span>
+        </div>
+        <h3 class="card-title3">AMBAND</h3>
+        <p class="card-desc">Penampilan band dari guru tahun kedua "ECLASIA" dengan nama band "AMBAND" yang akan
+          membawakan 2 lagu dengan judul Gorda Milikku dan Mazaya X Arjuna</p>
+      </div>
+      <div class="card-footer-bottom">
+        <span class="card-time"><i class="far fa-clock"></i> 6 Menit</span>
+        <a href="javascript:void(0)" class="card-detail-link btn-buka-detail" data-kode="A-02"
+          data-kategori="Musik & Suara" data-judul="AMBAND" data-durasi="6 Menit" data-gambar="img/back1.png"
+          data-deskripsi="Penampilan band dari guru tahun kedua ECLASIA dengan nama band AMBAND yang akan
+          membawakan 2 lagu dengan judul Gorda Milikku dan Mazaya X Arjuna" data-vokalis="Zaki Mubarak"
+          data-gitaris="Naufal Hakim" data-drummer="Bagas Setiawan" data-keyboardis="Alif Rahman"
+          data-bassist="Reza Mahendra" data-lagu="Gorda Milikku"
+          data-lirik="Hanya bilik bambu tempat tinggal kita&#10;Tanpa hiasan, tanpa lukisan&#10;Beratap jerami, beralaskan tanah&#10;Namun semua ini punya kita"
+          data-lagu2="Tendangan Dari Langit"
+          data-lirik2="Di saat terlintas di benakku&#10;Serasa hariku anganku ingin sepertimu&#10;Terus seiring berjalannya waktu&#10;Serasa hidupku karenamulah aku">
+          Lihat Detail &rarr;
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card2 card-categori" data-category="seni musik">
+      <div>
+        <div class="card-header-top">
+          <span class="badge-number">03</span>
+          <span class="badge-code">A-03</span>
+        </div>
+        <h3 class="card-title3">IN.BAND</h3>
+        <p class="card-desc">Grup musik akustik santai berpadu narasi teatrikal kebangsaan.</p>
+      </div>
+      <div class="card-footer-bottom">
+        <span class="card-time"><i class="far fa-clock"></i> 5 Menit</span>
+        <a href="javascript:void(0)" class="card-detail-link btn-buka-detail" data-kode="A-03"
+          data-kategori="Seni Teater" data-judul="IN.BAND" data-durasi="5 Menit"
+          data-gambar="https://placehold.co/800x420/ff6600/ffffff?text=IN.BAND+-+Acoustic+Theater"
+          data-deskripsi="Aksi panggung penuh semangat kebangsaan yang memadukan musik akustik dan monolog puitis."
+          data-vokalis="Fadhil Akbar" data-gitaris="Gilang Ramadhan" data-drummer="Hafiz Maulana"
+          data-keyboardis="Iqbal Tawakal" data-bassist="Jihan Syahputra" data-lagu="Gorda Milikku"
+          data-lirik="Hanya bilik bambu tempat tinggal kita&#10;Tanpa hiasan, tanpa lukisan&#10;Beratap jerami, beralaskan tanah&#10;Namun semua ini punya kita"
+          data-lagu2="Tendangan Dari Langit"
+          data-lirik2="Di saat terlintas di benakku&#10;Serasa hariku anganku ingin sepertimu&#10;Terus seiring berjalannya waktu&#10;Serasa hidupku karenamulah aku">
+          Lihat Detail &rarr;
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card2 card-categori" data-category="seni musik">
+      <div>
+        <div class="card-header-top">
+          <span class="badge-number">04</span>
+          <span class="badge-code">A-04</span>
+        </div>
+        <h3 class="card-title3">CE.BAND</h3>
+        <p class="card-desc">Penampilan musik penutup yang meriah bersama koreografi panggung.</p>
+      </div>
+      <div class="card-footer-bottom">
+        <span class="card-time"><i class="far fa-clock"></i> 7 Menit</span>
+        <a href="javascript:void(0)" class="card-detail-link btn-buka-detail" data-kode="A-04"
+          data-kategori="Seni Tari & Atraksi" data-judul="CE.BAND" data-durasi="7 Menit"
+          data-gambar="https://placehold.co/800x420/16587b/ffffff?text=CE.BAND+-+Grand+Finale"
+          data-deskripsi="Melantunkan lagu penuh kehangatan sebagai penutup sesi yang mengajak seluruh penonton bernyanyi bersama."
+          data-vokalis="Kamaludin" data-gitaris="Lukman Hakim" data-drummer="Miftahul Huda"
+          data-keyboardis="Nabilul Lubab" data-bassist="Oki Setiawan" data-lagu="Gorda Milikku"
+          data-lirik="Hanya bilik bambu tempat tinggal kita&#10;Tanpa hiasan, tanpa lukisan&#10;Beratap jerami, beralaskan tanah&#10;Namun semua ini punya kita"
+          data-lagu2="Tendangan Dari Langit"
+          data-lirik2="Di saat terlintas di benakku&#10;Serasa hariku anganku ingin sepertimu&#10;Terus seiring berjalannya waktu&#10;Serasa hidupku karenamulah aku">
+          Lihat Detail &rarr;
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 5 - Seni Visual / Short Movie -->
+    <div class="card2 card-categori" data-category="seni visual">
+      <div>
+        <div class="card-header-top">
+          <span class="badge-number">05</span>
+          <span class="badge-code">V-01</span>
+        </div>
+        <h3 class="card-title3">Jejak di Balik Panggung</h3>
+        <p class="card-desc">Film pendek dokumenter/drama tentang proses di balik layar.</p>
+      </div>
+      <div class="card-footer-bottom">
+        <span class="card-time"><i class="far fa-clock"></i> 12 Menit</span>
+        <a href="javascript:void(0)" class="card-detail-link btn-buka-detail" data-kode="V-01"
+          data-kategori="Short Movie" data-judul="Jejak di Balik Panggung" data-durasi="12 Menit"
+          data-gambar="img/back1.png" data-deskripsi="Film pendek dokumenter/drama tentang proses di balik layar."
+          data-video="mp4/Day 1.mp4" data-kru="Sutradara: Ahmad Fauzi, Sinematografi: Rizky Pratama"
+          data-skrip="[SCENE 1 - INT. RUANG BELAKANG - SORE]&#10;Suara gitar terdengar samar dari balik tirai panggung...">
+          Lihat Detail &rarr;
+        </a>
+      </div>
+    </div>
+
+    <!-- vidio 2 -->
+    <div class="card2 card-categori" data-category="seni visual">
+      <div>
+        <div class="card-header-top">
+          <span class="badge-number">05</span>
+          <span class="badge-code">V-01</span>
+        </div>
+        <h3 class="card-title3">Jejak di Balik Panggung</h3>
+        <p class="card-desc">Film pendek dokumenter/drama tentang proses di balik layar.</p>
+      </div>
+      <div class="card-footer-bottom">
+        <span class="card-time"><i class="far fa-clock"></i> 12 Menit</span>
+        <a href="javascript:void(0)" class="card-detail-link btn-buka-detail" data-kode="V-01"
+          data-kategori="Short Movie" data-judul="Jejak di Balik Panggung" data-durasi="12 Menit"
+          data-gambar="img/back1.png" data-deskripsi="Film pendek dokumenter/drama tentang proses di balik layar."
+          data-video="mp4/Day 1.mp4" data-kru="Sutradara: Ahmad Fauzi, Sinematografi: Rizky Pratama"
+          data-skrip="[SCENE 1 - INT. RUANG BELAKANG - SORE]&#10;Suara gitar terdengar samar dari balik tirai panggung...">
+          Lihat Detail &rarr;
+        </a>
+      </div>
+    </div>
+
+    <!-- vidio 3 -->
+
+    <div class="card2 card-categori" data-category="seni visual">
+      <div>
+        <div class="card-header-top">
+          <span class="badge-number">05</span>
+          <span class="badge-code">V-01</span>
+        </div>
+        <h3 class="card-title3">Jejak di Balik Panggung</h3>
+        <p class="card-desc">Film pendek dokumenter/drama tentang proses di balik layar.</p>
+      </div>
+      <div class="card-footer-bottom">
+        <span class="card-time"><i class="far fa-clock"></i> 12 Menit</span>
+        <a href="javascript:void(0)" class="card-detail-link btn-buka-detail" data-kode="V-01"
+          data-kategori="Short Movie" data-judul="Jejak di Balik Panggung" data-durasi="12 Menit"
+          data-gambar="img/back1.png" data-deskripsi="Film pendek dokumenter/drama tentang proses di balik layar."
+          data-video="mp4/Day 1.mp4" data-kru="Sutradara: Ahmad Fauzi, Sinematografi: Rizky Pratama"
+          data-skrip="[SCENE 1 - INT. RUANG BELAKANG - SORE]&#10;Suara gitar terdengar samar dari balik tirai panggung...">
+          Lihat Detail &rarr;
+        </a>
+      </div>
+    </div>
+
+    <!-- vidio 4 -->
+
+    <div class="card2 card-categori" data-category="seni visual">
+      <div>
+        <div class="card-header-top">
+          <span class="badge-number">05</span>
+          <span class="badge-code">V-01</span>
+        </div>
+        <h3 class="card-title3">Jejak di Balik Panggung</h3>
+        <p class="card-desc">Film pendek dokumenter/drama tentang proses di balik layar.</p>
+      </div>
+      <div class="card-footer-bottom">
+        <span class="card-time"><i class="far fa-clock"></i> 12 Menit</span>
+        <a href="javascript:void(0)" class="card-detail-link btn-buka-detail" data-kode="V-01"
+          data-kategori="Short Movie" data-judul="Jejak di Balik Panggung" data-durasi="12 Menit"
+          data-gambar="img/back1.png" data-deskripsi="Film pendek dokumenter/drama tentang proses di balik layar."
+          data-video="mp4/Day 1.mp4" data-kru="Sutradara: Ahmad Fauzi, Sinematografi: Rizky Pratama"
+          data-skrip="[SCENE 1 - INT. RUANG BELAKANG - SORE]&#10;Suara gitar terdengar samar dari balik tirai panggung...">
+          Lihat Detail &rarr;
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- ini bagian tile line -->
+
+  <div class="container" id="timeline">
+    <div class="d-flex flex-column title-about">
+      <span>TIME LINE ACARA</span>
+      <span class="title-about2">GORDA COLOURFUL MUSIC</span>
+    </div>
+    <p class="about-deskripsi">Jelajahi lebih dekat rangkaian acara, jadwal pelaksanaan, serta berbagai penampilan
+      menarik yang akan memeriahkan setiap momen malam hari ini.</p>
+    <!-- ini bagian sususan acara -->
+
+    <section class="acara-tl-section" id="timelineAcara">
+      <div class="acara-tl-container">
+
+        <!-- Item 1 -->
+        <div class="acara-tl-row is-active" data-step="1" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">1</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">VISUAL PEMBUKAAN & MC</h4>
+              <span class="acara-tl-duration">2 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="acara-tl-row" data-step="2" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">2</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">MASTER OF CEREMONY</h4>
+              <span class="acara-tl-duration">8 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="acara-tl-row" data-step="3" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">3</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">SAMBUTAN BAPAK WAKIL PENGASUH & PEMBUKAAN SIMBOLIS </h4>
+              <span class="acara-tl-duration">10 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">4</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">DEMO LIGHTING & LED</h4>
+              <span class="acara-tl-duration">3 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">5</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">GRAND OPENING (PENAMPILAN GORDA BAND)</h4>
+              <span class="acara-tl-duration">8 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">6</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">MASTER OF CEREMONY</h4>
+              <span class="acara-tl-duration">2 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">7</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">PEMBACAAN KRITERIA PENILAIAN</h4>
+              <span class="acara-tl-duration">5 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">8</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">VISUAL SHORT MOVIE (INTEGRATED GENERATION)</h4>
+              <span class="acara-tl-duration">4 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">9</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">VISUAL PERSONIL (INTEGRATED GENERATION)</h4>
+              <span class="acara-tl-duration">3 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">10</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">BAND INTEGRATED-INBAND</h4>
+              <span class="acara-tl-duration">12 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">11</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">VISUAL SHORT MOVIE (CREDIBLE GENERATION)</h4>
+              <span class="acara-tl-duration">4 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">12</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">VISUAL PERSONIL (CREDIBLE GENERATION)</h4>
+              <span class="acara-tl-duration">3 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">13</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">BAND CREDIBLE-CEBAND</h4>
+              <span class="acara-tl-duration">12 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">13</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">VISUAL SHORT MOVIE (BRILLIANT GENERATION)</h4>
+              <span class="acara-tl-duration">4 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">14</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">MASTER OF CEREMONY</h4>
+              <span class="acara-tl-duration">2 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">15</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">PENAMPILAN DANGDUT BAPAK WAKIL PENGASUH</h4>
+              <span class="acara-tl-duration">10 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">16</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">PENAMPILAN AL-USTADZ RIFKY YULIAN SYAH BAGUSBASKORO, S.Th.I, M.Ag</h4>
+              <span class="acara-tl-duration">6 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">17</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">VISUAL PERSONIL (BRILLIANT GENERATION)</h4>
+              <span class="acara-tl-duration">3 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">18</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">BAND BRILLIANT-BRISIC</h4>
+              <span class="acara-tl-duration">12 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">19</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">VISUAL SHORT MOVIE (COMMITTED GENERATION)</h4>
+              <span class="acara-tl-duration">4 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">20</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">VISUAL PERSONIL (COMMITTED GENERATION)</h4>
+              <span class="acara-tl-duration">3 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">21</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">BAND COMMITTED-AMBAND</h4>
+              <span class="acara-tl-duration">12 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">22</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">MASTER OF CEREMONY</h4>
+              <span class="acara-tl-duration">2 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">23</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">BAND LAST TEAM</h4>
+              <span class="acara-tl-duration">6 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">24</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">GRAND CLOSING & SESERAHAN KENANG-KENANGAN</h4>
+              <span class="acara-tl-duration">10 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">25</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">AFTER MOVIE</h4>
+              <span class="acara-tl-duration">3 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">26</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">PEMBACAAN HASIL PENILAIAN & PEMBAGIAN HADIAH</h4>
+              <span class="acara-tl-duration">10 Menit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-tl-row" data-step="4" tabindex="0">
+          <div class="acara-tl-axis">
+            <span class="acara-tl-node">
+              <span class="acara-tl-num">27</span>
+            </span>
+          </div>
+          <div class="acara-tl-pill">
+            <div class="acara-tl-avatar">
+              <img src="img/not2.png" alt="Logo Acara">
+            </div>
+            <div class="acara-tl-info">
+              <h4 class="acara-tl-title">PENUTUPAN & EVALUASI</h4>
+              <span class="acara-tl-duration">10 Menit</span>
+            </div>
+          </div>
+        </div>
+
+
+
+      </div>
+    </section>
+
+
+
+  </div>
+
+
+  <!-- bagian juri -->
+
+  <div class="container">
+    <div class="d-flex flex-column title-about" id="judge">
+      <span>JURI PENILAIAN</span>
+      <span class="title-about2">GORDA COLOURFUL MUSIC</span>
+    </div>
+    <p class="about-deskripsi">Beberapa juri yang akan menilai penampilan yang akan tampil malam hari ini.</p>
+
+    <section class="juri-section" id="daftarJuri">
+      <div class="juri-list">
+        <!-- Juri 1 -->
+        <article class="juri-card-row">
+          <div class="juri-avatar-box">
+            <img src="img/Rifky (3).png" alt="Al Ustadz Rifky Yulian Syah Bagus Baskoro,S.Th.I, M.Ag"
+              class="juri-avatar-img" />
+          </div>
+
+          <div class="juri-meta">
+            <h4 class="juri-fullname">Al Ustadz Rifky Yulian Syah Bagus Baskoro,S.Th.I, M.Ag</h4>
+
+            <div class="juri-role-heading">Kategori Juri</div>
+            <span class="juri-badge">All Category</span>
+            <a href="https://www.instagram.com/rifkyuliansyah/" target="_blank" rel="noopener noreferrer"
+              class="juri-ig-link" data-handle="rifkyuliansyah" aria-label="Instagram rifkyuliansyah">
+              <svg class="juri-ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span class="juri-ig-user">rifkyuliansyah</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Juri 2 -->
+        <article class="juri-card-row">
+          <div class="juri-avatar-box">
+            <img src="img/amar.png" alt="Al Ustadz Ziauddin Farhani" class="juri-avatar-img" />
+          </div>
+
+          <div class="juri-meta">
+            <h4 class="juri-fullname">Al Ustadz Ziauddin Farhani</h4>
+
+            <div class="juri-role-heading">Kategori Juri</div>
+            <span class="juri-badge">All Category</span>
+            <a href="https://www.instagram.com/ziauddinfarhani/?hl=en" target="_blank" rel="noopener noreferrer"
+              class="juri-ig-link" data-handle="ziauddinfarhani" aria-label="Instagram ziauddinfarhani">
+              <svg class="juri-ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span class="juri-ig-user">ziauddinfarhani</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Juri 3 -->
+        <article class="juri-card-row">
+          <div class="juri-avatar-box">
+            <img src="img/amzu.png" alt="Al Ustadz Amar Zuhdi Akhdan" class="juri-avatar-img" />
+          </div>
+
+          <div class="juri-meta">
+            <h4 class="juri-fullname">Al Ustadz Amar Zuhdi Akhdan</h4>
+
+            <div class="juri-role-heading">Kategori Juri</div>
+            <span class="juri-badge">All Category</span>
+            <a href="https://www.instagram.com/ammarzuhday/?hl=en" target="_blank" rel="noopener noreferrer"
+              class="juri-ig-link" data-handle="ammarzuhday" aria-label="Instagram ammarzuhday">
+              <svg class="juri-ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span class="juri-ig-user">ammarzuhday</span>
+            </a>
+          </div>
+        </article>
+
+
+        <!-- Juri 3 -->
+        <article class="juri-card-row">
+          <div class="juri-avatar-box">
+            <img src="img/abidli.png" alt="Al Ustadz Abidly Robbi Antama Ulana" class="juri-avatar-img" />
+          </div>
+
+          <div class="juri-meta">
+            <h4 class="juri-fullname">Al Ustadz Abidly Robbi Antama Ulana</h4>
+
+            <div class="juri-role-heading">Kategori Juri</div>
+            <span class="juri-badge">All Category</span>
+            <a href="https://www.instagram.com/abiedlyrb_/" target="_blank" rel="noopener noreferrer"
+              class="juri-ig-link" data-handle="abiedlyrb_" aria-label="Instagram abiedlyrb_">
+              <svg class="juri-ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span class="juri-ig-user">abiedlyrb_</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- ================= 2. MODAL DETAIL ACARA (STRUKTUR SKETSA 2 KOLOM) ================= -->
+  <div class="modal fade" id="modalDetailAcara" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-custom-da p-3">
+
+        <!-- Tombol Close Modal -->
+        <div class="modal-header border-0 pb-0">
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body">
+          <div class="row gx-3 modal-row-custom">
+
+            <!-- ================= SISI KIRI: Foto, Info Dasar, Deskripsi, & Personel ================= -->
+            <div class="modal-col-left">
+
+              <!-- 1. Foto Utama (Disembunyikan saat Short Movie) -->
+              <div id="wrapGambarModal" class="mb-3 border-gambar">
+                <img src="" id="modalGambar" class="img-fluid rounded-4 w-100 border border-info border-opacity-50"
+                  style="height: 180px; object-fit: cover; border-radius: 20px !important; box-shadow: 0 10px 20px rgba(163, 177, 198, 0.3);"
+                  alt="Foto Acara" title="Klik untuk memperbesar">
+              </div>
+
+              <!-- 2. Nama Acara & Durasi -->
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <div>
+                  <span id="modalKode" class="badge-kategori border border-info text-info me-1">A-01</span>
+                  <span id="modalKategori" class="badge-kategori">Kategori</span>
+                </div>
+                <span class="badge-kategori border border-info text-info"><i class="far fa-clock"></i> <span
+                    id="modalDurasi">7 Menit</span></span>
+              </div>
+
+              <h4 id="modalJudul" class="fw-bold text-info mb-2" style="font-size: 40px; color: #16587b !important;">
+                NAMA ACARA
+              </h4>
+
+              <!-- 3. Deskripsi Acara -->
+              <div class="modal-subtitle mt-2 mb-1" style="font-size: 12px;">Deskripsi Acara</div>
+              <div class="modal-box-item mb-2">
+                <p id="modalDeskripsi" class="small mb-0" style="font-size: 13px;">Deskripsi acara...</p>
+              </div>
+
+              <!-- 4. Susunan Personel (Disembunyikan saat Short Movie) -->
+              <div id="blokMusikKiri">
+                <div class="modal-subtitle mt-2 mb-1" style="font-size: 12px;">Susunan Personil</div>
+
+                <div class="personel-outer-box">
+                  <div class="personel-role-title">VOCALIST</div>
+                  <div class="personel-inner-box">
+                    <ul id="modalVokalis" class="personel-list mb-0"></ul>
+                  </div>
+                </div>
+
+                <div class="personel-outer-box">
+                  <div class="personel-role-title">DRUMMER</div>
+                  <div class="personel-inner-box">
+                    <ul id="modalDrummer" class="personel-list mb-0"></ul>
+                  </div>
+                </div>
+
+                <div class="personel-outer-box">
+                  <div class="personel-role-title">GUITARIST</div>
+                  <div class="personel-inner-box">
+                    <ul id="modalGitaris" class="personel-list mb-0"></ul>
+                  </div>
+                </div>
+
+                <div class="personel-outer-box">
+                  <div class="personel-role-title">KEYBOARDIST</div>
+                  <div class="personel-inner-box">
+                    <ul id="modalKeyboardis" class="personel-list mb-0"></ul>
+                  </div>
+                </div>
+
+                <div class="personel-outer-box mb-0">
+                  <div class="personel-role-title">BASSIST</div>
+                  <div class="personel-inner-box">
+                    <ul id="modalBassist" class="personel-list mb-0"></ul>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- ================= SISI KANAN: Lirik Lagu (Musik) / Video & Skrip (Short Movie) ================= -->
+            <div class="modal-col-right">
+
+              <!-- BLOK LIRIK MUSIK (Disembunyikan saat Short Movie) -->
+              <div id="blokMusikKanan">
+                <!-- LAGU 1 -->
+                <div class="text-center mb-2" style="padding-bottom: 20px; padding-top: 20px;">
+                  <h5 class="fw-bold mb-1" style="font-size: 14px; color: #0f172a;">LIRIK LAGU 1</h5>
+                  <span id="modalLagu" class="badge fw-bold px-3 py-2 rounded-pill"
+                    style="font-size: 12px; background-color: #16587b; color: #ffffff; letter-spacing: 2px;">Judul Lagu
+                    1</span>
+                </div>
+
+                <div class="lirik-scroll-box mb-3" style="max-height: 240px;">
+                  <pre id="modalLirik" class="small font-monospace mb-0"
+                    style="white-space: pre-wrap; background: transparent; border: none; font-size: 13px; color: #8d8d8d;">Muat lirik lagu...</pre>
+                </div>
+
+                <!-- LAGU 2 (Otomatis muncul jika data-lagu2 diisi) -->
+                <div id="wrapLagu2">
+                  <div class="text-center mb-2" style="padding-bottom: 20px; padding-top: 20px;">
+                    <h5 class="fw-bold mb-1" style="font-size: 14px; color: #16587b;">LIRIK LAGU 2</h5>
+                    <span id="modalLagu2" class="badge fw-bold px-3 py-2 rounded-pill"
+                      style="font-size: 12px; background-color: #16587b; color: #ffffff; letter-spacing: 2px;">Judul
+                      Lagu
+                      2</span>
+                  </div>
+
+                  <div class="lirik-scroll-box" style="max-height: 240px;">
+                    <pre id="modalLirik2" class="small font-monospace mb-0"
+                      style="white-space: pre-wrap; background: transparent; border: none; font-size: 13px; color: #1e293b;">Muat lirik lagu kedua...</pre>
+                  </div>
+                </div>
+              </div>
+
+              <!-- BLOK VIDEO LOKAL & SKRIP (Muncul saat Short Movie) -->
+              <div id="blokVideo" class="w-100" style="display: none;">
+                <div class="mb-3">
+                  <h6 class="fw-bold mb-2" style="color: #16587b;">Preview Video / Short Movie</h6>
+                  <video id="modalVideoPlayer" controls preload="metadata" class="w-100 rounded-4"
+                    style="max-height: 240px; background: #0f172a; border-radius: 20px !important;"></video>
+                </div>
+
+                <div class="mb-3">
+                  <small class="text-uppercase fw-bold d-block mb-1" style="color: #16587b;">Sutradara / Kru
+                    Produksi</small>
+                  <p id="modalKruVideo" class="mb-0">-</p>
+                </div>
+
+                <div id="wrapSkripVideo" class="mb-2" style="display: none;">
+                  <small class="text-uppercase fw-bold d-block mb-1" style="color: #16587b;">Teks Skrip</small>
+                  <div class="lirik-scroll-box">
+                    <pre id="modalSkrip" class="small font-monospace mb-0"
+                      style="white-space: pre-wrap; background: transparent; border: none; font-size: 11.5px; color: var(--text-main, #1e293b);">-</pre>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <!-- LIGHTBOX PREVIEW GAMBAR (Letakkan sebelum </body>) -->
+  <div id="imageLightbox" class="img-lightbox" aria-hidden="true">
+    <button type="button" id="closeLightbox" class="img-lightbox-close" aria-label="Tutup gambar">&times;</button>
+    <img id="lightboxImg" src="" alt="Preview Gambar">
+    <div id="lightboxCaption" class="img-lightbox-caption"></div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+    integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+    integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+    crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
